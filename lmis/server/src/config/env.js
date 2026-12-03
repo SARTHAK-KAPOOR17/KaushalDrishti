@@ -16,7 +16,7 @@ export const env = Object.freeze({
   nodeEnv: process.env.NODE_ENV || "development",
   port: parsePort(process.env.PORT, 5000),
   mongoUri: process.env.MONGO_URI || "mongodb://localhost:27017/kaushaldrishti",
-  redisUrl: process.env.REDIS_URL || "redis://localhost:6379",
+  redisUrl: process.env.REDIS_URL || "redis://localhost:6380",
   jwtSecret: process.env.JWT_SECRET || "",
   mlServiceUrl: (process.env.ML_SERVICE_URL || "http://localhost:8000").replace(/\/+$/, ""),
   geminiApiKey: process.env.GEMINI_API_KEY || "",
