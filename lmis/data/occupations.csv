@@ -1,0 +1,51 @@
+nco_code,title,aliases,nsqf_trade,nsqf_level,sector
+2512.0100,Junior Software Developer,Software Developer|Application Developer|Backend Coder,Junior Software Developer,4,IT-ITeS
+2512.0200,Web Developer,Frontend Developer|UI Developer|Full Stack Trainee,Web Developer,4,IT-ITeS
+2514.0100,Software Test Engineer,QA Tester|Manual Tester|Software QA Associate,Software Test Engineer,5,IT-ITeS
+2521.0100,Database Administrator Junior,SQL Associate|Database Operator|DB Support Analyst,Database Administrator Junior,5,IT-ITeS
+2522.0100,Cloud Support Associate,Cloud Ops Technician|AWS/Azure Support|Cloud Helpdesk Engineer,Cloud Support Associate,5,IT-ITeS
+2523.0100,Network Administrator Associate,LAN/WAN Technician|Network Support Engineer|NOC Technician,Network Administrator Associate,4,IT-ITeS
+2529.0100,Cybersecurity Operations Analyst,SOC Analyst L1|Information Security Associate|Cyber Analyst,Cybersecurity Operations Analyst,5,IT-ITeS
+2120.0100,Data Analyst,Junior Data Analyst|BI Reporting Analyst|MIS Data Specialist,Data Analyst,5,IT-ITeS
+2511.0100,AI Data Annotator,ML Data Labeling Associate|AI Training Specialist|Data Curator,AI Data Annotator,4,IT-ITeS
+3511.0100,Desktop Support Engineer,IT Helpdesk Technician|System Support Executive|L1 IT Support,Desktop Support Engineer,4,IT-ITeS
+3512.0100,Technical Support Executive,IT Support Specialist|Service Desk Analyst|BPO Tech Support,Technical Support Executive,4,IT-ITeS
+4132.0100,Domestic Data Entry Operator,Data Entry Clerk|Back Office Executive|Digitization Operator,Domestic Data Entry Operator,3,IT-ITeS
+4222.0100,Customer Care Executive (Non-Voice),Chat Support Associate|Email Support Executive|CRM Associate,Customer Care Executive (Non-Voice),4,IT-ITeS
+2519.0100,DevOps Support Engineer,CI/CD Associate|Build & Release Technician|Site Reliability Trainee,DevOps Support Engineer,6,IT-ITeS
+2513.0100,UI/UX Design Associate,Product Design Trainee|Wireframe Designer|Interaction Designer,UI/UX Design Associate,5,IT-ITeS
+2512.0300,Mobile App Developer,Android Developer Trainee|Flutter Associate|iOS Junior Developer,Mobile App Developer,5,IT-ITeS
+3513.0100,ERP Support Analyst,SAP Support Executive|Enterprise App Associate|ERP Helpdesk,ERP Support Analyst,5,IT-ITeS
+3221.0100,General Duty Assistant,Hospital Ward Assistant|Patient Care Attendant|Nursing Aide,General Duty Assistant,4,Healthcare
+3221.0200,Home Health Aide,Home Care Attendant|Geriatric Caregiver|Domiciliary Care Worker,Home Health Aide,4,Healthcare
+3212.0100,Medical Laboratory Technician,Lab Technician|Pathology Lab Assistant|Clinical Lab Technologist,Medical Laboratory Technician,5,Healthcare
+3212.0200,Phlebotomy Technician,Blood Collection Technician|Phlebotomist|Sample Collection Executive,Phlebotomy Technician,4,Healthcare
+3213.0100,Pharmacy Assistant,Dispensary Assistant|Retail Pharma Executive|Chemist Counter Assistant,Pharmacy Assistant,4,Healthcare
+3211.0100,X-Ray Technician,Radiology Assistant|Diagnostic Imaging Technician|Radiography Technologist,X-Ray Technician,5,Healthcare
+3258.0100,Emergency Medical Technician,EMT Basic|Ambulance Paramedic|First Responder Technician,Emergency Medical Technician,4,Healthcare
+3251.0100,Dental Assistant,Chairside Dental Aide|Dental Clinic Technician|Oral Hygiene Assistant,Dental Assistant,4,Healthcare
+3255.0100,Physiotherapy Assistant,Rehab Therapy Aide|Physical Therapy Technician|Mobility Care Assistant,Physiotherapy Assistant,4,Healthcare
+3254.0100,Vision Technician,Optometry Assistant|Ophthalmic Technician|Eye Care Screener,Vision Technician,4,Healthcare
+3211.0200,Dialysis Technician,Hemodialysis Technologist|Renal Care Technician|Dialysis Unit Operator,Dialysis Technician,5,Healthcare
+3211.0300,Operation Theatre Technician,OT Assistant|Surgical Scrub Technician|Sterile Supply Aide,Operation Theatre Technician,5,Healthcare
+3211.0400,ICU Care Technician,Critical Care Assistant|Ventilator Support Aide|ICU Monitoring Tech,ICU Care Technician,5,Healthcare
+3344.0100,Medical Records Technician,Health Information Clerk|Clinical Coding Assistant|HIMS Executive,Medical Records Technician,4,Healthcare
+3214.0100,Biomedical Equipment Technician,Medical Device Service Tech|Hospital Equipment Engineer|BMET Associate,Biomedical Equipment Technician,5,Healthcare
+5321.0100,Maternity Care Assistant,Obstetric Support Aide|Postnatal Care Worker|ASHA Clinical Support,Maternity Care Assistant,4,Healthcare
+7411.0100,Electrician,Wireman|Electrical Technician|Maintenance Electrician,Electrician,4,Electronics
+7412.0100,Industrial Electrician,LT/HT Panel Technician|Factory Electrical Tech|Switchgear Wireman,Industrial Electrician,4,Electronics
+7421.0100,Solar Technician,Solar PV Installer|Solar Panel Technician|Rooftop Solar Engineer,Solar Technician,4,Electronics
+7412.0200,EV Technician,Electric Vehicle Service Tech|EV Battery & Drivetrain Tech|E-Mobility Mechanic,EV Technician,5,Electronics
+7421.0200,PCB Assembly Technician,SMT Line Operator|Printed Circuit Board Assembler|Electronics Soldering Tech,PCB Assembly Technician,4,Electronics
+7422.0100,Field Technician Computing & Peripherals,Hardware Repair Engineer|PC Maintenance Tech|Printer & IT Hardware Tech,Field Technician Computing & Peripherals,4,Electronics
+7421.0300,Consumer Electronics Repair Technician,TV & Appliance Service Tech|AC/Refrigerator PCB Tech|Home Appliance Repairer,Consumer Electronics Repair Technician,4,Electronics
+7422.0200,Telecom Tower Technician,RF Rigger|BTS Installation Tech|5G Tower Maintenance Tech,Telecom Tower Technician,4,Electronics
+7422.0300,Optical Fiber Splicer,OFC Technician|FTTH Splicing Engineer|Broadband Fiber Installer,Optical Fiber Splicer,4,Electronics
+3114.0100,Embedded Systems Technician,Microcontroller Test Tech|Firmware QA Technician|IoT Hardware Prototype Tech,Embedded Systems Technician,5,Electronics
+7421.0400,LED Light Repair & Assembly Technician,LED Driver Assembler|Solid State Lighting Tech|Luminaires QA Operator,LED Light Repair & Assembly Technician,3,Electronics
+7421.0500,CCTV & Security Surveillance Technician,IP Camera Installer|Access Control Technician|Surveillance System Tech,CCTV & Security Surveillance Technician,4,Electronics
+3114.0200,Semiconductor Assembly & Test Operator,OSAT Cleanroom Operator|IC Packaging Technician|Wafer Test Associate,Semiconductor Assembly & Test Operator,5,Electronics
+3114.0300,Drone Assembly & Maintenance Technician,UAV Technician|Multirotor Service Tech|Agri-Drone Field Operator,Drone Assembly & Maintenance Technician,5,Electronics
+7421.0600,Smart Meter Installation Technician,AMI Meter Technician|Digital Energy Meter Installer|Utility IoT Field Tech,Smart Meter Installation Technician,4,Electronics
+7223.0100,CNC Operator,CNC Turning & Milling Operator|CNC Machine Setter|VMC Machinist,CNC Operator,4,Electronics
+7412.0300,PLC & Automation Technician,Industrial Automation Tech|SCADA Panel Operator|Mechatronics Maintenance Tech,PLC & Automation Technician,5,Electronics
