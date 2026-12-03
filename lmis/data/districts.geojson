@@ -1,0 +1,4565 @@
+{
+  "type": "FeatureCollection",
+  "name": "kaushaldrishti_pilot_districts",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "PB-ASR",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-ASR",
+        "name": "Amritsar",
+        "lat": 31.634,
+        "lng": 74.8723
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.0656,
+              31.729
+            ],
+            [
+              74.8723,
+              31.824
+            ],
+            [
+              74.679,
+              31.729
+            ],
+            [
+              74.679,
+              31.539
+            ],
+            [
+              74.8723,
+              31.444
+            ],
+            [
+              75.0656,
+              31.539
+            ],
+            [
+              75.0656,
+              31.729
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-BNL",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-BNL",
+        "name": "Barnala",
+        "lat": 30.3782,
+        "lng": 75.5461
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7368,
+              30.4732
+            ],
+            [
+              75.5461,
+              30.5682
+            ],
+            [
+              75.3554,
+              30.4732
+            ],
+            [
+              75.3554,
+              30.2832
+            ],
+            [
+              75.5461,
+              30.1882
+            ],
+            [
+              75.7368,
+              30.2832
+            ],
+            [
+              75.7368,
+              30.4732
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-BTI",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-BTI",
+        "name": "Bathinda",
+        "lat": 30.211,
+        "lng": 74.9455
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.1359,
+              30.306
+            ],
+            [
+              74.9455,
+              30.401
+            ],
+            [
+              74.7551,
+              30.306
+            ],
+            [
+              74.7551,
+              30.116
+            ],
+            [
+              74.9455,
+              30.021
+            ],
+            [
+              75.1359,
+              30.116
+            ],
+            [
+              75.1359,
+              30.306
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-FDK",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-FDK",
+        "name": "Faridkot",
+        "lat": 30.6769,
+        "lng": 74.7583
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.9496,
+              30.7719
+            ],
+            [
+              74.7583,
+              30.8669
+            ],
+            [
+              74.567,
+              30.7719
+            ],
+            [
+              74.567,
+              30.5819
+            ],
+            [
+              74.7583,
+              30.4869
+            ],
+            [
+              74.9496,
+              30.5819
+            ],
+            [
+              74.9496,
+              30.7719
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-FGS",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-FGS",
+        "name": "Fatehgarh Sahib",
+        "lat": 30.6435,
+        "lng": 76.397
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.5883,
+              30.7385
+            ],
+            [
+              76.397,
+              30.8335
+            ],
+            [
+              76.2057,
+              30.7385
+            ],
+            [
+              76.2057,
+              30.5485
+            ],
+            [
+              76.397,
+              30.4535
+            ],
+            [
+              76.5883,
+              30.5485
+            ],
+            [
+              76.5883,
+              30.7385
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-FZK",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-FZK",
+        "name": "Fazilka",
+        "lat": 30.4036,
+        "lng": 74.028
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.2188,
+              30.4986
+            ],
+            [
+              74.028,
+              30.5936
+            ],
+            [
+              73.8372,
+              30.4986
+            ],
+            [
+              73.8372,
+              30.3086
+            ],
+            [
+              74.028,
+              30.2136
+            ],
+            [
+              74.2188,
+              30.3086
+            ],
+            [
+              74.2188,
+              30.4986
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-FZR",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-FZR",
+        "name": "Ferozepur",
+        "lat": 30.9331,
+        "lng": 74.6225
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8143,
+              31.0281
+            ],
+            [
+              74.6225,
+              31.1231
+            ],
+            [
+              74.4307,
+              31.0281
+            ],
+            [
+              74.4307,
+              30.8381
+            ],
+            [
+              74.6225,
+              30.7431
+            ],
+            [
+              74.8143,
+              30.8381
+            ],
+            [
+              74.8143,
+              31.0281
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-GSP",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-GSP",
+        "name": "Gurdaspur",
+        "lat": 32.0419,
+        "lng": 75.4053
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.5994,
+              32.1369
+            ],
+            [
+              75.4053,
+              32.2319
+            ],
+            [
+              75.2112,
+              32.1369
+            ],
+            [
+              75.2112,
+              31.9469
+            ],
+            [
+              75.4053,
+              31.8519
+            ],
+            [
+              75.5994,
+              31.9469
+            ],
+            [
+              75.5994,
+              32.1369
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-HSP",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-HSP",
+        "name": "Hoshiarpur",
+        "lat": 31.5143,
+        "lng": 75.9115
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1045,
+              31.6093
+            ],
+            [
+              75.9115,
+              31.7043
+            ],
+            [
+              75.7185,
+              31.6093
+            ],
+            [
+              75.7185,
+              31.4193
+            ],
+            [
+              75.9115,
+              31.3243
+            ],
+            [
+              76.1045,
+              31.4193
+            ],
+            [
+              76.1045,
+              31.6093
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-JAL",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-JAL",
+        "name": "Jalandhar",
+        "lat": 31.326,
+        "lng": 75.5762
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.7688,
+              31.421
+            ],
+            [
+              75.5762,
+              31.516
+            ],
+            [
+              75.3836,
+              31.421
+            ],
+            [
+              75.3836,
+              31.231
+            ],
+            [
+              75.5762,
+              31.136
+            ],
+            [
+              75.7688,
+              31.231
+            ],
+            [
+              75.7688,
+              31.421
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-KPT",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-KPT",
+        "name": "Kapurthala",
+        "lat": 31.3801,
+        "lng": 75.3811
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.5738,
+              31.4751
+            ],
+            [
+              75.3811,
+              31.5701
+            ],
+            [
+              75.1884,
+              31.4751
+            ],
+            [
+              75.1884,
+              31.2851
+            ],
+            [
+              75.3811,
+              31.1901
+            ],
+            [
+              75.5738,
+              31.2851
+            ],
+            [
+              75.5738,
+              31.4751
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-LDH",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-LDH",
+        "name": "Ludhiana",
+        "lat": 30.901,
+        "lng": 75.8573
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.0491,
+              30.996
+            ],
+            [
+              75.8573,
+              31.091
+            ],
+            [
+              75.6655,
+              30.996
+            ],
+            [
+              75.6655,
+              30.806
+            ],
+            [
+              75.8573,
+              30.711
+            ],
+            [
+              76.0491,
+              30.806
+            ],
+            [
+              76.0491,
+              30.996
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-MLK",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-MLK",
+        "name": "Malerkotla",
+        "lat": 30.525,
+        "lng": 75.8793
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.0703,
+              30.62
+            ],
+            [
+              75.8793,
+              30.715
+            ],
+            [
+              75.6883,
+              30.62
+            ],
+            [
+              75.6883,
+              30.43
+            ],
+            [
+              75.8793,
+              30.335
+            ],
+            [
+              76.0703,
+              30.43
+            ],
+            [
+              76.0703,
+              30.62
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-MNS",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-MNS",
+        "name": "Mansa",
+        "lat": 29.9995,
+        "lng": 75.4017
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.5917,
+              30.0945
+            ],
+            [
+              75.4017,
+              30.1895
+            ],
+            [
+              75.2117,
+              30.0945
+            ],
+            [
+              75.2117,
+              29.9045
+            ],
+            [
+              75.4017,
+              29.8095
+            ],
+            [
+              75.5917,
+              29.9045
+            ],
+            [
+              75.5917,
+              30.0945
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-MOG",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-MOG",
+        "name": "Moga",
+        "lat": 30.823,
+        "lng": 75.1734
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.365,
+              30.918
+            ],
+            [
+              75.1734,
+              31.013
+            ],
+            [
+              74.9818,
+              30.918
+            ],
+            [
+              74.9818,
+              30.728
+            ],
+            [
+              75.1734,
+              30.633
+            ],
+            [
+              75.365,
+              30.728
+            ],
+            [
+              75.365,
+              30.918
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-PTK",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-PTK",
+        "name": "Pathankot",
+        "lat": 32.2643,
+        "lng": 75.6421
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.8367,
+              32.3593
+            ],
+            [
+              75.6421,
+              32.4543
+            ],
+            [
+              75.4475,
+              32.3593
+            ],
+            [
+              75.4475,
+              32.1693
+            ],
+            [
+              75.6421,
+              32.0743
+            ],
+            [
+              75.8367,
+              32.1693
+            ],
+            [
+              75.8367,
+              32.3593
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-PAT",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-PAT",
+        "name": "Patiala",
+        "lat": 30.3398,
+        "lng": 76.3869
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.5776,
+              30.4348
+            ],
+            [
+              76.3869,
+              30.5298
+            ],
+            [
+              76.1962,
+              30.4348
+            ],
+            [
+              76.1962,
+              30.2448
+            ],
+            [
+              76.3869,
+              30.1498
+            ],
+            [
+              76.5776,
+              30.2448
+            ],
+            [
+              76.5776,
+              30.4348
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-RPR",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-RPR",
+        "name": "Rupnagar",
+        "lat": 30.9664,
+        "lng": 76.5331
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.725,
+              31.0614
+            ],
+            [
+              76.5331,
+              31.1564
+            ],
+            [
+              76.3412,
+              31.0614
+            ],
+            [
+              76.3412,
+              30.8714
+            ],
+            [
+              76.5331,
+              30.7764
+            ],
+            [
+              76.725,
+              30.8714
+            ],
+            [
+              76.725,
+              31.0614
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-SAS",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-SAS",
+        "name": "Sahibzada Ajit Singh Nagar",
+        "lat": 30.7046,
+        "lng": 76.7179
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.9093,
+              30.7996
+            ],
+            [
+              76.7179,
+              30.8946
+            ],
+            [
+              76.5265,
+              30.7996
+            ],
+            [
+              76.5265,
+              30.6096
+            ],
+            [
+              76.7179,
+              30.5146
+            ],
+            [
+              76.9093,
+              30.6096
+            ],
+            [
+              76.9093,
+              30.7996
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-SNG",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-SNG",
+        "name": "Sangrur",
+        "lat": 30.2458,
+        "lng": 75.8421
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.0326,
+              30.3408
+            ],
+            [
+              75.8421,
+              30.4358
+            ],
+            [
+              75.6516,
+              30.3408
+            ],
+            [
+              75.6516,
+              30.1508
+            ],
+            [
+              75.8421,
+              30.0558
+            ],
+            [
+              76.0326,
+              30.1508
+            ],
+            [
+              76.0326,
+              30.3408
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-SBS",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-SBS",
+        "name": "Shahid Bhagat Singh Nagar",
+        "lat": 31.1256,
+        "lng": 76.1186
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.3108,
+              31.2206
+            ],
+            [
+              76.1186,
+              31.3156
+            ],
+            [
+              75.9264,
+              31.2206
+            ],
+            [
+              75.9264,
+              31.0306
+            ],
+            [
+              76.1186,
+              30.9356
+            ],
+            [
+              76.3108,
+              31.0306
+            ],
+            [
+              76.3108,
+              31.2206
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-SMS",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-SMS",
+        "name": "Sri Muktsar Sahib",
+        "lat": 30.4762,
+        "lng": 74.5122
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.7031,
+              30.5712
+            ],
+            [
+              74.5122,
+              30.6662
+            ],
+            [
+              74.3213,
+              30.5712
+            ],
+            [
+              74.3213,
+              30.3812
+            ],
+            [
+              74.5122,
+              30.2862
+            ],
+            [
+              74.7031,
+              30.3812
+            ],
+            [
+              74.7031,
+              30.5712
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "PB-TTN",
+      "properties": {
+        "state": "Punjab",
+        "state_code": "PB",
+        "district_code": "PB-TTN",
+        "name": "Tarn Taran",
+        "lat": 31.4519,
+        "lng": 74.9278
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.1207,
+              31.5469
+            ],
+            [
+              74.9278,
+              31.6419
+            ],
+            [
+              74.7349,
+              31.5469
+            ],
+            [
+              74.7349,
+              31.3569
+            ],
+            [
+              74.9278,
+              31.2619
+            ],
+            [
+              75.1207,
+              31.3569
+            ],
+            [
+              75.1207,
+              31.5469
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-AHM",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-AHM",
+        "name": "Ahmednagar",
+        "lat": 19.0948,
+        "lng": 74.748
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.0596,
+              19.2648
+            ],
+            [
+              74.748,
+              19.4348
+            ],
+            [
+              74.4364,
+              19.2648
+            ],
+            [
+              74.4364,
+              18.9248
+            ],
+            [
+              74.748,
+              18.7548
+            ],
+            [
+              75.0596,
+              18.9248
+            ],
+            [
+              75.0596,
+              19.2648
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-AKL",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-AKL",
+        "name": "Akola",
+        "lat": 20.7002,
+        "lng": 77.0082
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.323,
+              20.8702
+            ],
+            [
+              77.0082,
+              21.0402
+            ],
+            [
+              76.6934,
+              20.8702
+            ],
+            [
+              76.6934,
+              20.5302
+            ],
+            [
+              77.0082,
+              20.3602
+            ],
+            [
+              77.323,
+              20.5302
+            ],
+            [
+              77.323,
+              20.8702
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-AMR",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-AMR",
+        "name": "Amravati",
+        "lat": 20.932,
+        "lng": 77.7523
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.0676,
+              21.102
+            ],
+            [
+              77.7523,
+              21.272
+            ],
+            [
+              77.437,
+              21.102
+            ],
+            [
+              77.437,
+              20.762
+            ],
+            [
+              77.7523,
+              20.592
+            ],
+            [
+              78.0676,
+              20.762
+            ],
+            [
+              78.0676,
+              21.102
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-AUR",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-AUR",
+        "name": "Aurangabad",
+        "lat": 19.8762,
+        "lng": 75.3433
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.6564,
+              20.0462
+            ],
+            [
+              75.3433,
+              20.2162
+            ],
+            [
+              75.0302,
+              20.0462
+            ],
+            [
+              75.0302,
+              19.7062
+            ],
+            [
+              75.3433,
+              19.5362
+            ],
+            [
+              75.6564,
+              19.7062
+            ],
+            [
+              75.6564,
+              20.0462
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-BEE",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-BEE",
+        "name": "Beed",
+        "lat": 18.9891,
+        "lng": 75.7601
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.0715,
+              19.1591
+            ],
+            [
+              75.7601,
+              19.3291
+            ],
+            [
+              75.4487,
+              19.1591
+            ],
+            [
+              75.4487,
+              18.8191
+            ],
+            [
+              75.7601,
+              18.6491
+            ],
+            [
+              76.0715,
+              18.8191
+            ],
+            [
+              76.0715,
+              19.1591
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-BHD",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-BHD",
+        "name": "Bhandara",
+        "lat": 21.1777,
+        "lng": 79.657
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.9728,
+              21.3477
+            ],
+            [
+              79.657,
+              21.5177
+            ],
+            [
+              79.3412,
+              21.3477
+            ],
+            [
+              79.3412,
+              21.0077
+            ],
+            [
+              79.657,
+              20.8377
+            ],
+            [
+              79.9728,
+              21.0077
+            ],
+            [
+              79.9728,
+              21.3477
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-BUL",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-BUL",
+        "name": "Buldhana",
+        "lat": 20.5292,
+        "lng": 76.1842
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.4986,
+              20.6992
+            ],
+            [
+              76.1842,
+              20.8692
+            ],
+            [
+              75.8698,
+              20.6992
+            ],
+            [
+              75.8698,
+              20.3592
+            ],
+            [
+              76.1842,
+              20.1892
+            ],
+            [
+              76.4986,
+              20.3592
+            ],
+            [
+              76.4986,
+              20.6992
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-CHD",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-CHD",
+        "name": "Chandrapur",
+        "lat": 19.9615,
+        "lng": 79.2961
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.6094,
+              20.1315
+            ],
+            [
+              79.2961,
+              20.3015
+            ],
+            [
+              78.9828,
+              20.1315
+            ],
+            [
+              78.9828,
+              19.7915
+            ],
+            [
+              79.2961,
+              19.6215
+            ],
+            [
+              79.6094,
+              19.7915
+            ],
+            [
+              79.6094,
+              20.1315
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-DHU",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-DHU",
+        "name": "Dhule",
+        "lat": 20.9042,
+        "lng": 74.7749
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.0901,
+              21.0742
+            ],
+            [
+              74.7749,
+              21.2442
+            ],
+            [
+              74.4597,
+              21.0742
+            ],
+            [
+              74.4597,
+              20.7342
+            ],
+            [
+              74.7749,
+              20.5642
+            ],
+            [
+              75.0901,
+              20.7342
+            ],
+            [
+              75.0901,
+              21.0742
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-GAD",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-GAD",
+        "name": "Gadchiroli",
+        "lat": 20.1849,
+        "lng": 80.003
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.3167,
+              20.3549
+            ],
+            [
+              80.003,
+              20.5249
+            ],
+            [
+              79.6893,
+              20.3549
+            ],
+            [
+              79.6893,
+              20.0149
+            ],
+            [
+              80.003,
+              19.8449
+            ],
+            [
+              80.3167,
+              20.0149
+            ],
+            [
+              80.3167,
+              20.3549
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-GON",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-GON",
+        "name": "Gondia",
+        "lat": 21.4624,
+        "lng": 80.221
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.5374,
+              21.6324
+            ],
+            [
+              80.221,
+              21.8024
+            ],
+            [
+              79.9046,
+              21.6324
+            ],
+            [
+              79.9046,
+              21.2924
+            ],
+            [
+              80.221,
+              21.1224
+            ],
+            [
+              80.5374,
+              21.2924
+            ],
+            [
+              80.5374,
+              21.6324
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-HIN",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-HIN",
+        "name": "Hingoli",
+        "lat": 19.7174,
+        "lng": 77.1494
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4622,
+              19.8874
+            ],
+            [
+              77.1494,
+              20.0574
+            ],
+            [
+              76.8366,
+              19.8874
+            ],
+            [
+              76.8366,
+              19.5474
+            ],
+            [
+              77.1494,
+              19.3774
+            ],
+            [
+              77.4622,
+              19.5474
+            ],
+            [
+              77.4622,
+              19.8874
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-JAL",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-JAL",
+        "name": "Jalgaon",
+        "lat": 21.0077,
+        "lng": 75.5626
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              75.878,
+              21.1777
+            ],
+            [
+              75.5626,
+              21.3477
+            ],
+            [
+              75.2472,
+              21.1777
+            ],
+            [
+              75.2472,
+              20.8377
+            ],
+            [
+              75.5626,
+              20.6677
+            ],
+            [
+              75.878,
+              20.8377
+            ],
+            [
+              75.878,
+              21.1777
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-JLN",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-JLN",
+        "name": "Jalna",
+        "lat": 19.8347,
+        "lng": 75.8816
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.1946,
+              20.0047
+            ],
+            [
+              75.8816,
+              20.1747
+            ],
+            [
+              75.5686,
+              20.0047
+            ],
+            [
+              75.5686,
+              19.6647
+            ],
+            [
+              75.8816,
+              19.4947
+            ],
+            [
+              76.1946,
+              19.6647
+            ],
+            [
+              76.1946,
+              20.0047
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-KOL",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-KOL",
+        "name": "Kolhapur",
+        "lat": 16.705,
+        "lng": 74.2433
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5507,
+              16.875
+            ],
+            [
+              74.2433,
+              17.045
+            ],
+            [
+              73.9359,
+              16.875
+            ],
+            [
+              73.9359,
+              16.535
+            ],
+            [
+              74.2433,
+              16.365
+            ],
+            [
+              74.5507,
+              16.535
+            ],
+            [
+              74.5507,
+              16.875
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-LAT",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-LAT",
+        "name": "Latur",
+        "lat": 18.4088,
+        "lng": 76.5604
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.8707,
+              18.5788
+            ],
+            [
+              76.5604,
+              18.7488
+            ],
+            [
+              76.2501,
+              18.5788
+            ],
+            [
+              76.2501,
+              18.2388
+            ],
+            [
+              76.5604,
+              18.0688
+            ],
+            [
+              76.8707,
+              18.2388
+            ],
+            [
+              76.8707,
+              18.5788
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-MUC",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-MUC",
+        "name": "Mumbai City",
+        "lat": 18.9388,
+        "lng": 72.8354
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1467,
+              19.1088
+            ],
+            [
+              72.8354,
+              19.2788
+            ],
+            [
+              72.5241,
+              19.1088
+            ],
+            [
+              72.5241,
+              18.7688
+            ],
+            [
+              72.8354,
+              18.5988
+            ],
+            [
+              73.1467,
+              18.7688
+            ],
+            [
+              73.1467,
+              19.1088
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-MBS",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-MBS",
+        "name": "Mumbai Suburban",
+        "lat": 19.1136,
+        "lng": 72.8697
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.1813,
+              19.2836
+            ],
+            [
+              72.8697,
+              19.4536
+            ],
+            [
+              72.5581,
+              19.2836
+            ],
+            [
+              72.5581,
+              18.9436
+            ],
+            [
+              72.8697,
+              18.7736
+            ],
+            [
+              73.1813,
+              18.9436
+            ],
+            [
+              73.1813,
+              19.2836
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-NGP",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-NGP",
+        "name": "Nagpur",
+        "lat": 21.1458,
+        "lng": 79.0882
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.4039,
+              21.3158
+            ],
+            [
+              79.0882,
+              21.4858
+            ],
+            [
+              78.7725,
+              21.3158
+            ],
+            [
+              78.7725,
+              20.9758
+            ],
+            [
+              79.0882,
+              20.8058
+            ],
+            [
+              79.4039,
+              20.9758
+            ],
+            [
+              79.4039,
+              21.3158
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-NAN",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-NAN",
+        "name": "Nanded",
+        "lat": 19.1383,
+        "lng": 77.321
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.6327,
+              19.3083
+            ],
+            [
+              77.321,
+              19.4783
+            ],
+            [
+              77.0093,
+              19.3083
+            ],
+            [
+              77.0093,
+              18.9683
+            ],
+            [
+              77.321,
+              18.7983
+            ],
+            [
+              77.6327,
+              18.9683
+            ],
+            [
+              77.6327,
+              19.3083
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-NDB",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-NDB",
+        "name": "Nandurbar",
+        "lat": 21.3782,
+        "lng": 74.2409
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.5571,
+              21.5482
+            ],
+            [
+              74.2409,
+              21.7182
+            ],
+            [
+              73.9247,
+              21.5482
+            ],
+            [
+              73.9247,
+              21.2082
+            ],
+            [
+              74.2409,
+              21.0382
+            ],
+            [
+              74.5571,
+              21.2082
+            ],
+            [
+              74.5571,
+              21.5482
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-NSK",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-NSK",
+        "name": "Nashik",
+        "lat": 19.9975,
+        "lng": 73.7898
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.1031,
+              20.1675
+            ],
+            [
+              73.7898,
+              20.3375
+            ],
+            [
+              73.4765,
+              20.1675
+            ],
+            [
+              73.4765,
+              19.8275
+            ],
+            [
+              73.7898,
+              19.6575
+            ],
+            [
+              74.1031,
+              19.8275
+            ],
+            [
+              74.1031,
+              20.1675
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-OSM",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-OSM",
+        "name": "Osmanabad",
+        "lat": 18.186,
+        "lng": 76.0419
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.3518,
+              18.356
+            ],
+            [
+              76.0419,
+              18.526
+            ],
+            [
+              75.732,
+              18.356
+            ],
+            [
+              75.732,
+              18.016
+            ],
+            [
+              76.0419,
+              17.846
+            ],
+            [
+              76.3518,
+              18.016
+            ],
+            [
+              76.3518,
+              18.356
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-PLG",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-PLG",
+        "name": "Palghar",
+        "lat": 19.6967,
+        "lng": 72.7699
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.0826,
+              19.8667
+            ],
+            [
+              72.7699,
+              20.0367
+            ],
+            [
+              72.4572,
+              19.8667
+            ],
+            [
+              72.4572,
+              19.5267
+            ],
+            [
+              72.7699,
+              19.3567
+            ],
+            [
+              73.0826,
+              19.5267
+            ],
+            [
+              73.0826,
+              19.8667
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-PAR",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-PAR",
+        "name": "Parbhani",
+        "lat": 19.2608,
+        "lng": 76.7748
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.0867,
+              19.4308
+            ],
+            [
+              76.7748,
+              19.6008
+            ],
+            [
+              76.4629,
+              19.4308
+            ],
+            [
+              76.4629,
+              19.0908
+            ],
+            [
+              76.7748,
+              18.9208
+            ],
+            [
+              77.0867,
+              19.0908
+            ],
+            [
+              77.0867,
+              19.4308
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-PUN",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-PUN",
+        "name": "Pune",
+        "lat": 18.5204,
+        "lng": 73.8567
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.1672,
+              18.6904
+            ],
+            [
+              73.8567,
+              18.8604
+            ],
+            [
+              73.5462,
+              18.6904
+            ],
+            [
+              73.5462,
+              18.3504
+            ],
+            [
+              73.8567,
+              18.1804
+            ],
+            [
+              74.1672,
+              18.3504
+            ],
+            [
+              74.1672,
+              18.6904
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-RGD",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-RGD",
+        "name": "Raigad",
+        "lat": 18.5158,
+        "lng": 73.1822
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.4927,
+              18.6858
+            ],
+            [
+              73.1822,
+              18.8558
+            ],
+            [
+              72.8717,
+              18.6858
+            ],
+            [
+              72.8717,
+              18.3458
+            ],
+            [
+              73.1822,
+              18.1758
+            ],
+            [
+              73.4927,
+              18.3458
+            ],
+            [
+              73.4927,
+              18.6858
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-RTN",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-RTN",
+        "name": "Ratnagiri",
+        "lat": 16.9902,
+        "lng": 73.312
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.6199,
+              17.1602
+            ],
+            [
+              73.312,
+              17.3302
+            ],
+            [
+              73.0041,
+              17.1602
+            ],
+            [
+              73.0041,
+              16.8202
+            ],
+            [
+              73.312,
+              16.6502
+            ],
+            [
+              73.6199,
+              16.8202
+            ],
+            [
+              73.6199,
+              17.1602
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-SNG",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-SNG",
+        "name": "Sangli",
+        "lat": 16.8524,
+        "lng": 74.5815
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.8892,
+              17.0224
+            ],
+            [
+              74.5815,
+              17.1924
+            ],
+            [
+              74.2738,
+              17.0224
+            ],
+            [
+              74.2738,
+              16.6824
+            ],
+            [
+              74.5815,
+              16.5124
+            ],
+            [
+              74.8892,
+              16.6824
+            ],
+            [
+              74.8892,
+              17.0224
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-STR",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-STR",
+        "name": "Satara",
+        "lat": 17.6805,
+        "lng": 74.0183
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              74.3273,
+              17.8505
+            ],
+            [
+              74.0183,
+              18.0205
+            ],
+            [
+              73.7093,
+              17.8505
+            ],
+            [
+              73.7093,
+              17.5105
+            ],
+            [
+              74.0183,
+              17.3405
+            ],
+            [
+              74.3273,
+              17.5105
+            ],
+            [
+              74.3273,
+              17.8505
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-SND",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-SND",
+        "name": "Sindhudurg",
+        "lat": 16.3492,
+        "lng": 73.5594
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.8663,
+              16.5192
+            ],
+            [
+              73.5594,
+              16.6892
+            ],
+            [
+              73.2525,
+              16.5192
+            ],
+            [
+              73.2525,
+              16.1792
+            ],
+            [
+              73.5594,
+              16.0092
+            ],
+            [
+              73.8663,
+              16.1792
+            ],
+            [
+              73.8663,
+              16.5192
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-SOL",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-SOL",
+        "name": "Solapur",
+        "lat": 17.6599,
+        "lng": 75.9064
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.2154,
+              17.8299
+            ],
+            [
+              75.9064,
+              17.9999
+            ],
+            [
+              75.5974,
+              17.8299
+            ],
+            [
+              75.5974,
+              17.4899
+            ],
+            [
+              75.9064,
+              17.3199
+            ],
+            [
+              76.2154,
+              17.4899
+            ],
+            [
+              76.2154,
+              17.8299
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-THN",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-THN",
+        "name": "Thane",
+        "lat": 19.2183,
+        "lng": 72.9781
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.2899,
+              19.3883
+            ],
+            [
+              72.9781,
+              19.5583
+            ],
+            [
+              72.6663,
+              19.3883
+            ],
+            [
+              72.6663,
+              19.0483
+            ],
+            [
+              72.9781,
+              18.8783
+            ],
+            [
+              73.2899,
+              19.0483
+            ],
+            [
+              73.2899,
+              19.3883
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-WRD",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-WRD",
+        "name": "Wardha",
+        "lat": 20.7453,
+        "lng": 78.6022
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.9171,
+              20.9153
+            ],
+            [
+              78.6022,
+              21.0853
+            ],
+            [
+              78.2873,
+              20.9153
+            ],
+            [
+              78.2873,
+              20.5753
+            ],
+            [
+              78.6022,
+              20.4053
+            ],
+            [
+              78.9171,
+              20.5753
+            ],
+            [
+              78.9171,
+              20.9153
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-WSH",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-WSH",
+        "name": "Washim",
+        "lat": 20.1119,
+        "lng": 77.1319
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4455,
+              20.2819
+            ],
+            [
+              77.1319,
+              20.4519
+            ],
+            [
+              76.8183,
+              20.2819
+            ],
+            [
+              76.8183,
+              19.9419
+            ],
+            [
+              77.1319,
+              19.7719
+            ],
+            [
+              77.4455,
+              19.9419
+            ],
+            [
+              77.4455,
+              20.2819
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "MH-YVT",
+      "properties": {
+        "state": "Maharashtra",
+        "state_code": "MH",
+        "district_code": "MH-YVT",
+        "name": "Yavatmal",
+        "lat": 20.3888,
+        "lng": 78.1204
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.4345,
+              20.5588
+            ],
+            [
+              78.1204,
+              20.7288
+            ],
+            [
+              77.8063,
+              20.5588
+            ],
+            [
+              77.8063,
+              20.2188
+            ],
+            [
+              78.1204,
+              20.0488
+            ],
+            [
+              78.4345,
+              20.2188
+            ],
+            [
+              78.4345,
+              20.5588
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-ARY",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-ARY",
+        "name": "Ariyalur",
+        "lat": 11.1401,
+        "lng": 79.0786
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.264,
+              11.2451
+            ],
+            [
+              79.0786,
+              11.3501
+            ],
+            [
+              78.8932,
+              11.2451
+            ],
+            [
+              78.8932,
+              11.0351
+            ],
+            [
+              79.0786,
+              10.9301
+            ],
+            [
+              79.264,
+              11.0351
+            ],
+            [
+              79.264,
+              11.2451
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-CGL",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-CGL",
+        "name": "Chengalpattu",
+        "lat": 12.6921,
+        "lng": 79.976
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.1624,
+              12.7971
+            ],
+            [
+              79.976,
+              12.9021
+            ],
+            [
+              79.7896,
+              12.7971
+            ],
+            [
+              79.7896,
+              12.5871
+            ],
+            [
+              79.976,
+              12.4821
+            ],
+            [
+              80.1624,
+              12.5871
+            ],
+            [
+              80.1624,
+              12.7971
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-CHE",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-CHE",
+        "name": "Chennai",
+        "lat": 13.0827,
+        "lng": 80.2707
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.4574,
+              13.1877
+            ],
+            [
+              80.2707,
+              13.2927
+            ],
+            [
+              80.084,
+              13.1877
+            ],
+            [
+              80.084,
+              12.9777
+            ],
+            [
+              80.2707,
+              12.8727
+            ],
+            [
+              80.4574,
+              12.9777
+            ],
+            [
+              80.4574,
+              13.1877
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-CBE",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-CBE",
+        "name": "Coimbatore",
+        "lat": 11.0168,
+        "lng": 76.9558
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.1411,
+              11.1218
+            ],
+            [
+              76.9558,
+              11.2268
+            ],
+            [
+              76.7705,
+              11.1218
+            ],
+            [
+              76.7705,
+              10.9118
+            ],
+            [
+              76.9558,
+              10.8068
+            ],
+            [
+              77.1411,
+              10.9118
+            ],
+            [
+              77.1411,
+              11.1218
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-CUD",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-CUD",
+        "name": "Cuddalore",
+        "lat": 11.748,
+        "lng": 79.7714
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.9572,
+              11.853
+            ],
+            [
+              79.7714,
+              11.958
+            ],
+            [
+              79.5856,
+              11.853
+            ],
+            [
+              79.5856,
+              11.643
+            ],
+            [
+              79.7714,
+              11.538
+            ],
+            [
+              79.9572,
+              11.643
+            ],
+            [
+              79.9572,
+              11.853
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-DPI",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-DPI",
+        "name": "Dharmapuri",
+        "lat": 12.1211,
+        "lng": 78.1582
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.3442,
+              12.2261
+            ],
+            [
+              78.1582,
+              12.3311
+            ],
+            [
+              77.9722,
+              12.2261
+            ],
+            [
+              77.9722,
+              12.0161
+            ],
+            [
+              78.1582,
+              11.9111
+            ],
+            [
+              78.3442,
+              12.0161
+            ],
+            [
+              78.3442,
+              12.2261
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-DGL",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-DGL",
+        "name": "Dindigul",
+        "lat": 10.3624,
+        "lng": 77.9695
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.1544,
+              10.4674
+            ],
+            [
+              77.9695,
+              10.5724
+            ],
+            [
+              77.7846,
+              10.4674
+            ],
+            [
+              77.7846,
+              10.2574
+            ],
+            [
+              77.9695,
+              10.1524
+            ],
+            [
+              78.1544,
+              10.2574
+            ],
+            [
+              78.1544,
+              10.4674
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-ERD",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-ERD",
+        "name": "Erode",
+        "lat": 11.341,
+        "lng": 77.7172
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.9027,
+              11.446
+            ],
+            [
+              77.7172,
+              11.551
+            ],
+            [
+              77.5317,
+              11.446
+            ],
+            [
+              77.5317,
+              11.236
+            ],
+            [
+              77.7172,
+              11.131
+            ],
+            [
+              77.9027,
+              11.236
+            ],
+            [
+              77.9027,
+              11.446
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-KLK",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-KLK",
+        "name": "Kallakurichi",
+        "lat": 11.7384,
+        "lng": 78.9639
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.1496,
+              11.8434
+            ],
+            [
+              78.9639,
+              11.9484
+            ],
+            [
+              78.7782,
+              11.8434
+            ],
+            [
+              78.7782,
+              11.6334
+            ],
+            [
+              78.9639,
+              11.5284
+            ],
+            [
+              79.1496,
+              11.6334
+            ],
+            [
+              79.1496,
+              11.8434
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-KPM",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-KPM",
+        "name": "Kancheepuram",
+        "lat": 12.8342,
+        "lng": 79.7036
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.8901,
+              12.9392
+            ],
+            [
+              79.7036,
+              13.0442
+            ],
+            [
+              79.5171,
+              12.9392
+            ],
+            [
+              79.5171,
+              12.7292
+            ],
+            [
+              79.7036,
+              12.6242
+            ],
+            [
+              79.8901,
+              12.7292
+            ],
+            [
+              79.8901,
+              12.9392
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-KKI",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-KKI",
+        "name": "Kanniyakumari",
+        "lat": 8.0883,
+        "lng": 77.5385
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.7222,
+              8.1933
+            ],
+            [
+              77.5385,
+              8.2983
+            ],
+            [
+              77.3548,
+              8.1933
+            ],
+            [
+              77.3548,
+              7.9833
+            ],
+            [
+              77.5385,
+              7.8783
+            ],
+            [
+              77.7222,
+              7.9833
+            ],
+            [
+              77.7222,
+              8.1933
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-KAR",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-KAR",
+        "name": "Karur",
+        "lat": 10.9601,
+        "lng": 78.0766
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.2618,
+              11.0651
+            ],
+            [
+              78.0766,
+              11.1701
+            ],
+            [
+              77.8914,
+              11.0651
+            ],
+            [
+              77.8914,
+              10.8551
+            ],
+            [
+              78.0766,
+              10.7501
+            ],
+            [
+              78.2618,
+              10.8551
+            ],
+            [
+              78.2618,
+              11.0651
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-KRI",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-KRI",
+        "name": "Krishnagiri",
+        "lat": 12.5186,
+        "lng": 78.2137
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.4,
+              12.6236
+            ],
+            [
+              78.2137,
+              12.7286
+            ],
+            [
+              78.0274,
+              12.6236
+            ],
+            [
+              78.0274,
+              12.4136
+            ],
+            [
+              78.2137,
+              12.3086
+            ],
+            [
+              78.4,
+              12.4136
+            ],
+            [
+              78.4,
+              12.6236
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-MDU",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-MDU",
+        "name": "Madurai",
+        "lat": 9.9252,
+        "lng": 78.1198
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.3044,
+              10.0302
+            ],
+            [
+              78.1198,
+              10.1352
+            ],
+            [
+              77.9352,
+              10.0302
+            ],
+            [
+              77.9352,
+              9.8202
+            ],
+            [
+              78.1198,
+              9.7152
+            ],
+            [
+              78.3044,
+              9.8202
+            ],
+            [
+              78.3044,
+              10.0302
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-MYD",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-MYD",
+        "name": "Mayiladuthurai",
+        "lat": 11.1018,
+        "lng": 79.652
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.8373,
+              11.2068
+            ],
+            [
+              79.652,
+              11.3118
+            ],
+            [
+              79.4667,
+              11.2068
+            ],
+            [
+              79.4667,
+              10.9968
+            ],
+            [
+              79.652,
+              10.8918
+            ],
+            [
+              79.8373,
+              10.9968
+            ],
+            [
+              79.8373,
+              11.2068
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-NGP",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-NGP",
+        "name": "Nagapattinam",
+        "lat": 10.7672,
+        "lng": 79.8449
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.03,
+              10.8722
+            ],
+            [
+              79.8449,
+              10.9772
+            ],
+            [
+              79.6598,
+              10.8722
+            ],
+            [
+              79.6598,
+              10.6622
+            ],
+            [
+              79.8449,
+              10.5572
+            ],
+            [
+              80.03,
+              10.6622
+            ],
+            [
+              80.03,
+              10.8722
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-NMK",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-NMK",
+        "name": "Namakkal",
+        "lat": 11.2189,
+        "lng": 78.1674
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.3528,
+              11.3239
+            ],
+            [
+              78.1674,
+              11.4289
+            ],
+            [
+              77.982,
+              11.3239
+            ],
+            [
+              77.982,
+              11.1139
+            ],
+            [
+              78.1674,
+              11.0089
+            ],
+            [
+              78.3528,
+              11.1139
+            ],
+            [
+              78.3528,
+              11.3239
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-NLG",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-NLG",
+        "name": "Nilgiris",
+        "lat": 11.4916,
+        "lng": 76.7337
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              76.9193,
+              11.5966
+            ],
+            [
+              76.7337,
+              11.7016
+            ],
+            [
+              76.5481,
+              11.5966
+            ],
+            [
+              76.5481,
+              11.3866
+            ],
+            [
+              76.7337,
+              11.2816
+            ],
+            [
+              76.9193,
+              11.3866
+            ],
+            [
+              76.9193,
+              11.5966
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-PBL",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-PBL",
+        "name": "Perambalur",
+        "lat": 11.2342,
+        "lng": 78.8807
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.0661,
+              11.3392
+            ],
+            [
+              78.8807,
+              11.4442
+            ],
+            [
+              78.6953,
+              11.3392
+            ],
+            [
+              78.6953,
+              11.1292
+            ],
+            [
+              78.8807,
+              11.0242
+            ],
+            [
+              79.0661,
+              11.1292
+            ],
+            [
+              79.0661,
+              11.3392
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-PDK",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-PDK",
+        "name": "Pudukkottai",
+        "lat": 10.3797,
+        "lng": 78.8208
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.0057,
+              10.4847
+            ],
+            [
+              78.8208,
+              10.5897
+            ],
+            [
+              78.6359,
+              10.4847
+            ],
+            [
+              78.6359,
+              10.2747
+            ],
+            [
+              78.8208,
+              10.1697
+            ],
+            [
+              79.0057,
+              10.2747
+            ],
+            [
+              79.0057,
+              10.4847
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-RPT",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-RPT",
+        "name": "Ranipet",
+        "lat": 12.9272,
+        "lng": 79.3193
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.5059,
+              13.0322
+            ],
+            [
+              79.3193,
+              13.1372
+            ],
+            [
+              79.1327,
+              13.0322
+            ],
+            [
+              79.1327,
+              12.8222
+            ],
+            [
+              79.3193,
+              12.7172
+            ],
+            [
+              79.5059,
+              12.8222
+            ],
+            [
+              79.5059,
+              13.0322
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-RMD",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-RMD",
+        "name": "Ramanathapuram",
+        "lat": 9.3639,
+        "lng": 78.8395
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.0238,
+              9.4689
+            ],
+            [
+              78.8395,
+              9.5739
+            ],
+            [
+              78.6552,
+              9.4689
+            ],
+            [
+              78.6552,
+              9.2589
+            ],
+            [
+              78.8395,
+              9.1539
+            ],
+            [
+              79.0238,
+              9.2589
+            ],
+            [
+              79.0238,
+              9.4689
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-SLM",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-SLM",
+        "name": "Salem",
+        "lat": 11.6643,
+        "lng": 78.146
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.3317,
+              11.7693
+            ],
+            [
+              78.146,
+              11.8743
+            ],
+            [
+              77.9603,
+              11.7693
+            ],
+            [
+              77.9603,
+              11.5593
+            ],
+            [
+              78.146,
+              11.4543
+            ],
+            [
+              78.3317,
+              11.5593
+            ],
+            [
+              78.3317,
+              11.7693
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-SVG",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-SVG",
+        "name": "Sivaganga",
+        "lat": 9.8433,
+        "lng": 78.4809
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.6655,
+              9.9483
+            ],
+            [
+              78.4809,
+              10.0533
+            ],
+            [
+              78.2963,
+              9.9483
+            ],
+            [
+              78.2963,
+              9.7383
+            ],
+            [
+              78.4809,
+              9.6333
+            ],
+            [
+              78.6655,
+              9.7383
+            ],
+            [
+              78.6655,
+              9.9483
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-TKS",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-TKS",
+        "name": "Tenkasi",
+        "lat": 8.9591,
+        "lng": 77.3152
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.4993,
+              9.0641
+            ],
+            [
+              77.3152,
+              9.1691
+            ],
+            [
+              77.1311,
+              9.0641
+            ],
+            [
+              77.1311,
+              8.8541
+            ],
+            [
+              77.3152,
+              8.7491
+            ],
+            [
+              77.4993,
+              8.8541
+            ],
+            [
+              77.4993,
+              9.0641
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-TNJ",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-TNJ",
+        "name": "Thanjavur",
+        "lat": 10.787,
+        "lng": 79.1378
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.3229,
+              10.892
+            ],
+            [
+              79.1378,
+              10.997
+            ],
+            [
+              78.9527,
+              10.892
+            ],
+            [
+              78.9527,
+              10.682
+            ],
+            [
+              79.1378,
+              10.577
+            ],
+            [
+              79.3229,
+              10.682
+            ],
+            [
+              79.3229,
+              10.892
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-THN",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-THN",
+        "name": "Theni",
+        "lat": 10.0104,
+        "lng": 77.4768
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.6615,
+              10.1154
+            ],
+            [
+              77.4768,
+              10.2204
+            ],
+            [
+              77.2921,
+              10.1154
+            ],
+            [
+              77.2921,
+              9.9054
+            ],
+            [
+              77.4768,
+              9.8004
+            ],
+            [
+              77.6615,
+              9.9054
+            ],
+            [
+              77.6615,
+              10.1154
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-TUT",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-TUT",
+        "name": "Thoothukudi",
+        "lat": 8.7642,
+        "lng": 78.1348
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.3188,
+              8.8692
+            ],
+            [
+              78.1348,
+              8.9742
+            ],
+            [
+              77.9508,
+              8.8692
+            ],
+            [
+              77.9508,
+              8.6592
+            ],
+            [
+              78.1348,
+              8.5542
+            ],
+            [
+              78.3188,
+              8.6592
+            ],
+            [
+              78.3188,
+              8.8692
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-TRY",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-TRY",
+        "name": "Tiruchirappalli",
+        "lat": 10.7905,
+        "lng": 78.7047
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.8898,
+              10.8955
+            ],
+            [
+              78.7047,
+              11.0005
+            ],
+            [
+              78.5196,
+              10.8955
+            ],
+            [
+              78.5196,
+              10.6855
+            ],
+            [
+              78.7047,
+              10.5805
+            ],
+            [
+              78.8898,
+              10.6855
+            ],
+            [
+              78.8898,
+              10.8955
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-TNV",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-TNV",
+        "name": "Tirunelveli",
+        "lat": 8.7139,
+        "lng": 77.7567
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.9407,
+              8.8189
+            ],
+            [
+              77.7567,
+              8.9239
+            ],
+            [
+              77.5727,
+              8.8189
+            ],
+            [
+              77.5727,
+              8.6089
+            ],
+            [
+              77.7567,
+              8.5039
+            ],
+            [
+              77.9407,
+              8.6089
+            ],
+            [
+              77.9407,
+              8.8189
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-TPT",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-TPT",
+        "name": "Tirupathur",
+        "lat": 12.495,
+        "lng": 78.5678
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.7541,
+              12.6
+            ],
+            [
+              78.5678,
+              12.705
+            ],
+            [
+              78.3815,
+              12.6
+            ],
+            [
+              78.3815,
+              12.39
+            ],
+            [
+              78.5678,
+              12.285
+            ],
+            [
+              78.7541,
+              12.39
+            ],
+            [
+              78.7541,
+              12.6
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-TPR",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-TPR",
+        "name": "Tiruppur",
+        "lat": 11.1085,
+        "lng": 77.3411
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.5264,
+              11.2135
+            ],
+            [
+              77.3411,
+              11.3185
+            ],
+            [
+              77.1558,
+              11.2135
+            ],
+            [
+              77.1558,
+              11.0035
+            ],
+            [
+              77.3411,
+              10.8985
+            ],
+            [
+              77.5264,
+              11.0035
+            ],
+            [
+              77.5264,
+              11.2135
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-TLR",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-TLR",
+        "name": "Tiruvallur",
+        "lat": 13.1439,
+        "lng": 79.9089
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.0957,
+              13.2489
+            ],
+            [
+              79.9089,
+              13.3539
+            ],
+            [
+              79.7221,
+              13.2489
+            ],
+            [
+              79.7221,
+              13.0389
+            ],
+            [
+              79.9089,
+              12.9339
+            ],
+            [
+              80.0957,
+              13.0389
+            ],
+            [
+              80.0957,
+              13.2489
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-TVM",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-TVM",
+        "name": "Tiruvannamalai",
+        "lat": 12.2253,
+        "lng": 79.0747
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.2608,
+              12.3303
+            ],
+            [
+              79.0747,
+              12.4353
+            ],
+            [
+              78.8886,
+              12.3303
+            ],
+            [
+              78.8886,
+              12.1203
+            ],
+            [
+              79.0747,
+              12.0153
+            ],
+            [
+              79.2608,
+              12.1203
+            ],
+            [
+              79.2608,
+              12.3303
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-TVR",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-TVR",
+        "name": "Tiruvarur",
+        "lat": 10.7661,
+        "lng": 79.6344
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.8195,
+              10.8711
+            ],
+            [
+              79.6344,
+              10.9761
+            ],
+            [
+              79.4493,
+              10.8711
+            ],
+            [
+              79.4493,
+              10.6611
+            ],
+            [
+              79.6344,
+              10.5561
+            ],
+            [
+              79.8195,
+              10.6611
+            ],
+            [
+              79.8195,
+              10.8711
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-VLR",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-VLR",
+        "name": "Vellore",
+        "lat": 12.9165,
+        "lng": 79.1325
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.3191,
+              13.0215
+            ],
+            [
+              79.1325,
+              13.1265
+            ],
+            [
+              78.9459,
+              13.0215
+            ],
+            [
+              78.9459,
+              12.8115
+            ],
+            [
+              79.1325,
+              12.7065
+            ],
+            [
+              79.3191,
+              12.8115
+            ],
+            [
+              79.3191,
+              13.0215
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-VPM",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-VPM",
+        "name": "Viluppuram",
+        "lat": 11.9401,
+        "lng": 79.4861
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              79.672,
+              12.0451
+            ],
+            [
+              79.4861,
+              12.1501
+            ],
+            [
+              79.3002,
+              12.0451
+            ],
+            [
+              79.3002,
+              11.8351
+            ],
+            [
+              79.4861,
+              11.7301
+            ],
+            [
+              79.672,
+              11.8351
+            ],
+            [
+              79.672,
+              12.0451
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "TN-VRD",
+      "properties": {
+        "state": "Tamil Nadu",
+        "state_code": "TN",
+        "district_code": "TN-VRD",
+        "name": "Virudhunagar",
+        "lat": 9.568,
+        "lng": 77.9624
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              78.1468,
+              9.673
+            ],
+            [
+              77.9624,
+              9.778
+            ],
+            [
+              77.778,
+              9.673
+            ],
+            [
+              77.778,
+              9.463
+            ],
+            [
+              77.9624,
+              9.358
+            ],
+            [
+              78.1468,
+              9.463
+            ],
+            [
+              78.1468,
+              9.673
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

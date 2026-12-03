@@ -45,7 +45,9 @@ Thumbs.db
 # Data & ML artifacts (keep folder structure)
 data/raw/*
 data/processed/*
+data/generated/*
 !data/.gitkeep
+!data/generated/.gitkeep
 ml-service/models/*.pkl
 ml-service/models/*.joblib
 ml-service/models/*.pt
