@@ -1,3 +1,4 @@
+
 # KaushalDrishti — AI-Enabled Labour Market Intelligence System (LMIS)
 
 Labour Market Intelligence System built for **MSDE / NCVET** planners to aggregate labour demand signals, cross-reference training capacity, forecast demand-supply gaps at the sector and district level, and expose interactive drill-downs and export APIs.
@@ -49,7 +50,7 @@ Copy-Item ml-service/.env.example ml-service/.env
 Copy-Item client/.env.example client/.env
 ```
 
-## Running Locally (Phase 0)
+## Running Locally
 
 ### 1. Start MongoDB and Redis
 
@@ -57,7 +58,7 @@ Copy-Item client/.env.example client/.env
 docker compose up -d
 ```
 
-If port `6379` or `27017` is already in use on your host, override the host port mapping via `REDIS_PORT` or `MONGO_PORT` (for example, `REDIS_PORT=6380 docker compose up -d` in bash, or `$env:REDIS_PORT="6380"; docker compose up -d` in PowerShell).
+If port `6379` or `27017` is already in use on your host, override the host port mapping via `REDIS_PORT` or `MONGO_PORT` (for example, `REDIS_PORT=6380 docker compose up -d` in bash, or `$env:REDIS_PORT="6380"; docker compose up -d` in PowerShell). Make sure `server/.env` has `REDIS_URL=redis://localhost:6380` if using port `6380`.
 
 Verify containers are healthy:
 
@@ -65,7 +66,27 @@ Verify containers are healthy:
 docker compose ps
 ```
 
-### 2. Start the FastAPI ML Service (`http://localhost:8000`)
+### 2. Generate Synthetic & Reference GeoJSON Data (`data/`)
+
+Ensure `pandas` and `numpy` are installed in your Python environment, then run:
+
+```bash
+cd data
+python generate_geojson.py   # Optional: regenerates simplified districts.geojson from districts.csv
+python generate.py           # Generates 36-month signals, capacity, employment stats & postings in data/generated/
+```
+
+### 3. Seed MongoDB (`server/`)
+
+The seed script is idempotent (safe to re-run) and loads occupations, districts, training capacities, employment statistics, and synthetic job postings:
+
+```bash
+cd server
+npm install
+npm run seed
+```
+
+### 4. Start the FastAPI ML Service (`http://localhost:8000`)
 
 ```bash
 cd ml-service
@@ -76,7 +97,7 @@ pip install -r requirements.txt
 uvicorn app.main:app --reload --port 8000
 ```
 
-### 3. Start the Express Server (`http://localhost:5000`)
+### 5. Start the Express Server (`http://localhost:5000`)
 
 ```bash
 cd server
@@ -84,7 +105,7 @@ npm install
 npm run dev
 ```
 
-### 4. Start the React + Vite Client (`http://localhost:5173`)
+### 6. Start the React + Vite Client (`http://localhost:5173`)
 
 ```bash
 cd client
@@ -97,10 +118,12 @@ npm run dev
 - **Server (`server/`)**: `npm run lint` and `npm run format:check`
 - **Client (`client/`)**: `npm run lint` and `npm run format:check`
 - **ML Service (`ml-service/`)**: `ruff check .` and `ruff format --check .`
+- **Data Scripts (`data/`)**: `ruff check .` and `ruff format --check .`
 
-## Health Check Endpoints
+## Health & Metadata Endpoints
 
 - `GET http://localhost:8000/health` -> `{ "status": "ok", "service": "ml-service" }`
 - `GET http://localhost:5000/health` -> `{ "status": "ok", "service": "server" }`
 - `GET http://localhost:5000/health/all` -> `{ "status": "ok", "service": "server", "dependencies": { "ml-service": { "status": "ok", "service": "ml-service" } } }`
+- `GET http://localhost:5000/api/meta/summary` -> `{ "status": "ok", "collections": { ... }, "total": ... }`
 - `http://localhost:5173` -> Displays live status from `/health` and `/health/all`.
