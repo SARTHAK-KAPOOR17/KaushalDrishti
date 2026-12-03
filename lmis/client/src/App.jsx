@@ -10,7 +10,12 @@ function StatusBadge({ loading, ok }) {
 }
 
 function App() {
-  const [serverState, setServerState] = useState({ loading: true, ok: false, data: null, error: null });
+  const [serverState, setServerState] = useState({
+    loading: true,
+    ok: false,
+    data: null,
+    error: null,
+  });
   const [allState, setAllState] = useState({ loading: true, ok: false, data: null, error: null });
 
   const loadHealth = useCallback(async () => {

@@ -57,6 +57,8 @@ Copy-Item client/.env.example client/.env
 docker compose up -d
 ```
 
+If port `6379` or `27017` is already in use on your host, override the host port mapping via `REDIS_PORT` or `MONGO_PORT` (for example, `REDIS_PORT=6380 docker compose up -d` in bash, or `$env:REDIS_PORT="6380"; docker compose up -d` in PowerShell).
+
 Verify containers are healthy:
 
 ```bash
