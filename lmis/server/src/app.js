@@ -4,6 +4,7 @@ import helmet from "helmet";
 import morgan from "morgan";
 import { env } from "./config/env.js";
 import healthRoutes from "./routes/health.routes.js";
+import metaRoutes from "./routes/meta.routes.js";
 
 /**
  * Creates and configures the Express application instance.
@@ -22,8 +23,9 @@ export function createApp() {
   app.use(express.json());
   app.use(morgan(env.nodeEnv === "production" ? "combined" : "dev"));
 
-  // Health routes
+  // Health & metadata routes
   app.use("/", healthRoutes);
+  app.use("/api/meta", metaRoutes);
 
   // Fallback 404 handler
   app.use((req, res) => {
